@@ -1,4 +1,4 @@
-# payments-reconciliation-qa
+# Payments Reconciliation QA
 
 [![Pruebas](https://github.com/nataliatrobiano/payments-reconciliation-qa/actions/workflows/tests.yml/badge.svg)](https://github.com/nataliatrobiano/payments-reconciliation-qa/actions/workflows/tests.yml)
 
