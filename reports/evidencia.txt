@@ -1,0 +1,21 @@
+BUG-001: débitos con monto mayor al saldo: 11335
+   tx_id     type    amount  oldbalanceOrg  newbalanceOrig  isFraud
+TX000004  PAYMENT   3677.29            0.0             0.0        0
+TX000006  PAYMENT    885.95          588.0             0.0        0
+TX000010 TRANSFER 412906.88        10353.0             0.0        0
+TX000013  PAYMENT   1644.19            0.0             0.0        0
+TX000014 CASH_OUT 181062.00            0.0             0.0        0
+De esos, marcados como fraude: 0
+
+BUG-002: saldos incoherentes: 11336
+   tx_id     type    amount  oldbalanceOrg  newbalanceOrig  isFraud
+TX000004  PAYMENT   3677.29            0.0             0.0        0
+TX000006  PAYMENT    885.95          588.0             0.0        0
+TX000010 TRANSFER 412906.88        10353.0             0.0        0
+TX000013  PAYMENT   1644.19            0.0             0.0        0
+TX000014 CASH_OUT 181062.00            0.0             0.0        0
+
+Saldos incoherentes que además son débitos mayores al saldo: 11335
+Saldos incoherentes que NO son débitos mayores al saldo: 1
+   tx_id     type     amount  oldbalanceOrg  newbalanceOrig  isFraud
+TX008554 TRANSFER 4953893.08     4953893.08      4953893.08        1

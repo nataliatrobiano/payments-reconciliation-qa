@@ -81,3 +81,13 @@ def test_cash_in_no_cuenta_como_debito():
         "oldbalanceOrg": [100.0],
     })
     assert len(debito_mayor_al_saldo(df)) == 0
+
+
+def test_diferencia_de_un_centavo_no_es_error_de_saldo():
+    df = pd.DataFrame({
+        "type": ["CASH_IN"],
+        "amount": [317393.38],
+        "oldbalanceOrg": [8906617.38],
+        "newbalanceOrig": [9224010.75],
+    })
+    assert len(saldo_origen_incoherente(df)) == 0

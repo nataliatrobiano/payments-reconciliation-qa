@@ -26,5 +26,5 @@
 | Identificadores duplicados | 0 | 0.00% |
 | Montos menores o iguales a cero | 0 | 0.00% |
 | Tipos de operación inválidos | 0 | 0.00% |
-| Saldo de origen incoherente | 11856 | 59.28% |
+| Saldo de origen incoherente | 11336 | 56.68% |
 | Débito mayor al saldo disponible | 11335 | 56.67% |

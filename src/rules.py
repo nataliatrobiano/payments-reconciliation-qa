@@ -31,7 +31,8 @@ def _signo(df):
 def saldo_origen_incoherente(df, tolerancia=0.01):
     """Filas donde el saldo nuevo no es el saldo anterior más o menos el monto."""
     esperado = df["oldbalanceOrg"] + _signo(df) * df["amount"]
-    return df[(df["newbalanceOrig"] - esperado).abs() > tolerancia]
+    diferencia = (df["newbalanceOrig"] - esperado).abs().round(2)
+    return df[diferencia > tolerancia]
 
 
 def debito_mayor_al_saldo(df):
